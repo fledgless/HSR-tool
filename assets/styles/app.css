@@ -1,3 +1,35 @@
 body {
-    background-color: skyblue;
+    background-color: #1b2127;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+a {
+    color: #6a96d8;
+    text-decoration: none;
+}
+
+/* homepage styles */
+.logo-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    padding-top: 5rem;
+}
+
+.logo-links img {
+    max-width: 300px;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.logo-links img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
 }
